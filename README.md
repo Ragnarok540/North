@@ -1,6 +1,12 @@
 # North
 Like Forth, but in Nim
 
+North is a minimalist programming language, based on the [concatenative](https://en.wikipedia.org/wiki/Concatenative_programming_language)
+and [stack based](https://en.wikipedia.org/wiki/Stack-oriented_programming) paradigms,
+inspired by [Forth](https://en.wikipedia.org/wiki/Forth_(programming_language)),
+[Factor](https://en.wikipedia.org/wiki/Factor_(programming_language))
+and [Joy](https://en.wikipedia.org/wiki/Joy_(programming_language)).
+
 ```Factor
 : div-3 3 mod 0 = dup ;
 : print-fizz Fizz . ;
@@ -18,6 +24,8 @@ Like Forth, but in Nim
 
 do-fizz-buzz
 ```
+
+## Links
 
 - https://skilldrick.github.io/easyforth/
 - https://wiki.c2.com/?ForthLanguage
